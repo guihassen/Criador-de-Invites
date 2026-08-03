@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(gh issue *)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:discourse.mozilla.org)",
+      "Bash(flatpak list *)",
+      "Bash(flatpak info *)",
+      "Bash(flatpak override *)"
+    ]
+  }
+}
