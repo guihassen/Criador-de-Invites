@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Criador de Invites",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Transforma texto selecionado em um convite de calendário (.ics) ou evento no Google Agenda.",
   "permissions": ["contextMenus", "storage"],
   "background": {
@@ -14,7 +14,10 @@
   },
   "browser_specific_settings": {
     "gecko": {
-      "id": "criador-de-invites@guihassen"
+      "id": "criador-de-invites@guihassen",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
     }
   }
 }

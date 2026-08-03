@@ -7,7 +7,13 @@
       "WebFetch(domain:discourse.mozilla.org)",
       "Bash(flatpak list *)",
       "Bash(flatpak info *)",
-      "Bash(flatpak override *)"
+      "Bash(flatpak override *)",
+      "Bash(npx web-ext *)",
+      "WebFetch(domain:mzl.la)",
+      "WebFetch(domain:extensionworkshop.com)",
+      "Bash(node -e \"JSON.parse\\(require\\('fs'\\).readFileSync\\('manifest.json'\\)\\); console.log\\('JSON válido'\\)\")",
+      "Bash(node --check lib/parser.js)",
+      "Bash(node -e ' *)"
     ]
   }
 }
