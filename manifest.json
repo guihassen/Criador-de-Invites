@@ -5,11 +5,16 @@
   "description": "Transforma texto selecionado em um convite de calendário (.ics) ou evento no Google Agenda.",
   "permissions": ["contextMenus", "storage"],
   "background": {
-    "service_worker": "background/service-worker.js"
+    "scripts": ["background/service-worker.js"]
   },
   "icons": {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",
     "128": "icons/icon128.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "criador-de-invites@guihassen"
+    }
   }
 }

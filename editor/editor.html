@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Criador de Invites</title>
+  <link rel="stylesheet" href="editor.css" />
+</head>
+<body>
+  <header>
+    <h1>Criador de Invites</h1>
+    <p class="subtitle">Confira e corrija os dados antes de exportar. Nada é enviado para fora do seu navegador.</p>
+  </header>
+
+  <main id="app">
+    <p id="loading">Carregando seleção...</p>
+  </main>
+
+  <template id="event-card-template">
+    <section class="event-card">
+      <label>
+        Título
+        <input type="text" class="field-title" />
+      </label>
+
+      <div class="row">
+        <label>
+          Dia inteiro
+          <input type="checkbox" class="field-allday" />
+        </label>
+      </div>
+
+      <div class="row">
+        <label>
+          Início
+          <input type="datetime-local" class="field-start" />
+        </label>
+        <label>
+          Fim
+          <input type="datetime-local" class="field-end" />
+        </label>
+      </div>
+
+      <label>
+        Local
+        <input type="text" class="field-location" placeholder="Opcional" />
+      </label>
+
+      <label>
+        Descrição
+        <textarea class="field-description" rows="5"></textarea>
+      </label>
+
+      <div class="actions">
+        <button type="button" class="btn-export-ics">Exportar .ics</button>
+        <button type="button" class="btn-open-gcal btn-secondary">Abrir no Google Agenda</button>
+      </div>
+    </section>
+  </template>
+
+  <script src="../lib/chrono.min.js"></script>
+  <script src="../lib/parser.js"></script>
+  <script src="../lib/ics.js"></script>
+  <script src="../lib/gcal.js"></script>
+  <script src="editor.js"></script>
+</body>
+</html>
