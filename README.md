@@ -99,6 +99,29 @@ permanente, veja "Publicar" abaixo.)
    qualquer app de calendário) ou **Abrir no Google Agenda** (abre uma aba
    já preenchida para você salvar o evento).
 
+## Formatos de horário suportados
+
+O parser (`lib/parser.js`) reconhece um horário só quando há um marcador
+explícito no texto — nunca interpreta um número solto como hora (isso evita
+confundir preço, ano, número de sala etc. com horário). Formatos aceitos:
+
+- `20h`, `20h00`, `08h30`
+- `20:00`, `20:00h`, `08:30`
+- `20hs`, `20hrs`
+- `20 horas`, `20 horas e 30 minutos`, `20h e 30`
+- `meio-dia`, `meia-noite`
+- `8pm`, `8 pm`, `8am` (suporte solto a am/pm, para texto em inglês)
+
+Intervalos (início e fim) são reconhecidos quando dois horários aparecem
+próximos, ligados por `às`, `as`, `a`, `e`, `-`, `–` ou `até` — por exemplo:
+`14h às 15h`, `das 14h às 15h`, `de 14h a 15h`, `entre 14h e 15h`,
+`14h-15h`, `14:00-15:00`, `14h30 até 15h30`.
+
+Se nenhum desses formatos aparecer no texto, ou se o horário estiver escrito
+de um jeito muito diferente (por extenso, abreviações incomuns, etc.), o
+evento é criado sem horário definido e fica para você preencher na tela de
+revisão.
+
 ## Limitações conhecidas
 
 - O parser é otimizado para português (com fallback em inglês), mas não

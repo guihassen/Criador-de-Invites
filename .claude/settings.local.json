@@ -13,7 +13,10 @@
       "WebFetch(domain:extensionworkshop.com)",
       "Bash(node -e \"JSON.parse\\(require\\('fs'\\).readFileSync\\('manifest.json'\\)\\); console.log\\('JSON válido'\\)\")",
       "Bash(node --check lib/parser.js)",
-      "Bash(node -e ' *)"
+      "Bash(node -e ' *)",
+      "Bash(mkdir -p /tmp/claude-1000/-home-guilherme-Documentos-Projetos-Criador-de-Invites/b8fdb00c-35e2-4420-b1f6-d627e5803117/scratchpad)",
+      "Bash(cd *)",
+      "Bash(node *)"
     ]
   }
 }
